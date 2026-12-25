@@ -1,6 +1,5 @@
 csharp
 Console.WriteLine("Hello! Welcome to my GitHub 👋");
-Используйте код с осторожностью.
 
 👨‍💻 About Me
 
