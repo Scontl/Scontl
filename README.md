@@ -1,16 +1,24 @@
-## Hi there 👋
+csharp
+Console.WriteLine("Hello! Welcome to my GitHub 👋");
+Используйте код с осторожностью.
 
-<!--
-**Scontl/Scontl** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+👨‍💻 About Me
 
-Here are some ideas to get you started:
+I am an aspiring backend developer focused on C# and the .NET ecosystem. My main passion is building practical, useful software and tools that solve real-world problems. Right now, I am sharpening my skills in Object-Oriented Programming (OOP), data structures, and clean code practices.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🛠 Tech Stack & Tools
+
+• Language: C#
+• IDE: Visual Studio
+• Version Control: Git, GitHub
+
+📂 Featured Repositories
+
+• 💻 Projects — A collection of my mini-projects, console utilities, and practical C# applications.
+• 🥋 Codewars-Results — My solutions to algorithmic challenges (katas) on Codewars.
+
+🎯 Current Focus & Goals
+
+• Mastering C# fundamentals, OOP principles, and LINQ.
+• Building more complex, real-world backend applications.
+• Moving forward into databases and web development with ASP.NET Core.
