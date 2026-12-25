@@ -11,8 +11,8 @@ I am an aspiring backend developer focused on **C#** and the **.NET** ecosystem.
 - **Version Control:** Git, GitHub
 
 ### 📂 Featured Repositories
-- 💻 **[Projects](https://github.com)** — A collection of my mini-projects, console utilities, and practical C# applications.
-- 🥋 **[Codewars-Results](https://github.com)** — My solutions to algorithmic challenges (katas) on Codewars.
+- 💻 **[Projects]([https://github.com](https://github.com/Scontl/Projects))** — A collection of my mini-projects, console utilities, and practical C# applications.
+- 🥋 **[Codewars-Results]([https://github.com](https://github.com/Scontl/Codewars-Results))** — My solutions to algorithmic challenges (katas) on Codewars.
 
 ### 🎯 Current Focus & Goals
 - Mastering C# fundamentals, OOP principles, and LINQ.
