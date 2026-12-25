@@ -14,6 +14,7 @@ I am an aspiring backend developer focused on C# and the .NET ecosystem. My main
 
 • 💻 Projects — A collection of my mini-projects, console utilities, and practical C# applications.
 • 🥋 Codewars-Results — My solutions to algorithmic challenges (katas) on Codewars.
+• 🎮 Color-Cube — My first game built with Unity and C#.
 
 🎯 Current Focus & Goals
 
