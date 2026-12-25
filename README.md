@@ -19,3 +19,5 @@ I am an aspiring backend developer focused on **C#** and the **.NET** ecosystem.
 - Mastering C# fundamentals, OOP principles, and LINQ.
 - Building more complex, real-world backend applications.
 - Moving forward into databases and web development with **ASP.NET Core**.
+
+[![codewars](https://www.codewars.com/users/username/badges/small)](https://www.codewars.com/users/username)
