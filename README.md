@@ -1,4 +1,3 @@
-csharp
 Console.WriteLine("Hello! Welcome to my GitHub 👋");
 
 👨‍💻 About Me
